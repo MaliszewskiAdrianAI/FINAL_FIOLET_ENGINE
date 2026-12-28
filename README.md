@@ -106,3 +106,23 @@ Adrian Maliszewski
 Independent research on safety-critical systems and deterministic control of generative AI.
 
 
+
+
+## Additional top-level components
+
+The repository also contains supporting areas beyond the minimal core layout shown above:
+
+- `.github/workflows/` — GitHub Actions workflow definitions.
+- `demos/` and `examples/` — demonstration and example material.
+- `docs/` — supporting project documentation.
+- `experiments/` — experimental material.
+- `fiolet-host/` — host-side component.
+- `fiolet-python/` — Python-related modules.
+- `formal_specs/` — TLA+ formal specifications.
+- `notebooks/` — Jupyter notebook material.
+- `proofs/` — proof-related material.
+- `scripts/` — setup and helper scripts.
+
+## GitHub language statistics
+
+GitHub's language summary is an informational classification of tracked files. It is separate from build and test results; a language appearing in the summary does not indicate that its runtime has been installed or that the project has been executed.
