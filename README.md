@@ -101,6 +101,7 @@ Preserves all defined invariants.
 MIT License
 
 ## Author
+
 Adrian Maliszewski 
 Independent research on safety-critical systems and deterministic control of generative AI.
 
